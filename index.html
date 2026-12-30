@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Shrusti Collection</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background-color: #fdf8f5;
+      color: #2b211d;
+      line-height: 1.6;
+    }
+
+    header {
+      background-color: #7a1c3b;
+      color: #ffffff;
+      padding: 20px 24px;
+      text-align: center;
+    }
+
+    header h1 {
+      font-size: 2rem;
+      letter-spacing: 1px;
+      margin-bottom: 12px;
+    }
+
+    nav {
+      display: flex;
+      justify-content: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+
+    nav button {
+      background-color: #ffffff;
+      color: #7a1c3b;
+      border: none;
+      padding: 10px 18px;
+      border-radius: 6px;
+      font-size: 0.95rem;
+      font-weight: bold;
+      cursor: pointer;
+    }
+
+    nav button.active,
+    nav button:hover {
+      background-color: #f4c95d;
+      color: #2b211d;
+    }
+
+    main {
+      max-width: 1000px;
+      margin: 32px auto;
+      padding: 0 20px;
+      min-height: 55vh;
+    }
+
+    .page {
+      display: none;
+    }
+
+    .page.active {
+      display: block;
+    }
+
+    .welcome-box {
+      background-color: #ffffff;
+      border: 1px solid #ead8cf;
+      border-radius: 10px;
+      padding: 36px 24px;
+      text-align: center;
+    }
+
+    .welcome-box h2 {
+      font-size: 1.8rem;
+      color: #7a1c3b;
+      margin-bottom: 12px;
+    }
+
+    .welcome-box p {
+      font-size: 1.05rem;
+      color: #55443e;
+      margin-bottom: 24px;
+    }
+
+    .page-title {
+      font-size: 1.6rem;
+      color: #7a1c3b;
+      margin-bottom: 16px;
+      border-bottom: 2px solid #ead8cf;
+      padding-bottom: 8px;
+    }
+
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 20px;
+      margin-top: 16px;
+    }
+
+    .card {
+      background-color: #ffffff;
+      border: 1px solid #ead8cf;
+      border-radius: 8px;
+      padding: 18px;
+    }
+
+    .card h3 {
+      color: #7a1c3b;
+      margin-bottom: 6px;
+    }
+
+    .card p {
+      font-size: 0.95rem;
+      color: #55443e;
+    }
+
+    footer {
+      background-color: #2b211d;
+      color: #ffffff;
+      text-align: center;
+      padding: 24px 16px;
+      margin-top: 40px;
+      font-size: 0.95rem;
+    }
+
+    footer p {
+      margin: 4px 0;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Shrusti Collection</h1>
+    <nav aria-label="Main navigation">
+      <button id="btn-home" class="active" onclick="showPage('home')">Home</button>
+      <button id="btn-sarees" onclick="showPage('sarees')">Page 1: Sarees</button>
+      <button id="btn-kurtis" onclick="showPage('kurtis')">Page 2: Kurtis</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Welcome / Home -->
+    <section id="page-home" class="page active">
+      <div class="welcome-box">
+        <h2>Welcome to Shrusti Collection</h2>
+        <p>Explore our traditional and daily wear Sarees and Kurtis.</p>
+        <nav aria-label="Quick collection links">
+          <button onclick="showPage('sarees')">Go to Page 1: Sarees</button>
+          <button onclick="showPage('kurtis')">Go to Page 2: Kurtis</button>
+        </nav>
+      </div>
+    </section>
+
+    <!-- Page 1: Sarees -->
+    <section id="page-sarees" class="page">
+      <h2 class="page-title">Page 1: Sarees</h2>
+      <p>Browse our Sarees collection at Shrusti Collection.</p>
+      <div class="grid">
+        <div class="card">
+          <h3>Silk Sarees</h3>
+          <p>Rich weave sarees suitable for weddings, festivals, and special occasions.</p>
+        </div>
+        <div class="card">
+          <h3>Cotton Sarees</h3>
+          <p>Lightweight and breathable sarees for comfortable daily and office wear.</p>
+        </div>
+        <div class="card">
+          <h3>Festive &amp; Party Sarees</h3>
+          <p>Stylish border and drape designs for family gatherings and celebrations.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Page 2: Kurtis -->
+    <section id="page-kurtis" class="page">
+      <h2 class="page-title">Page 2: Kurtis</h2>
+      <p>Browse our Kurtis collection at Shrusti Collection.</p>
+      <div class="grid">
+        <div class="card">
+          <h3>Straight Kurtis</h3>
+          <p>Clean, versatile cuts ideal for everyday wear and work.</p>
+        </div>
+        <div class="card">
+          <h3>A-Line &amp; Flared Kurtis</h3>
+          <p>Comfortable silhouettes with easy movement for casual and festive days.</p>
+        </div>
+        <div class="card">
+          <h3>Printed &amp; Embroidered Kurtis</h3>
+          <p>Classic patterns and threadwork options in soft fabrics.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p><strong>Contact Us:</strong> 98986078892</p>
+    <p><strong>Address:</strong> A/P Nandani, Tal. Shirol, Dist. Kolhapur</p>
+  </footer>
+
+  <script>
+    function showPage(pageName) {
+      const pages = document.querySelectorAll('.page');
+      const buttons = document.querySelectorAll('header nav button');
+
+      pages.forEach(page => page.classList.remove('active'));
+      buttons.forEach(btn => btn.classList.remove('active'));
+
+      const targetPage = document.getElementById('page-' + pageName);
+      const targetBtn = document.getElementById('btn-' + pageName);
+
+      if (targetPage) targetPage.classList.add('active');
+      if (targetBtn) targetBtn.classList.add('active');
+    }
+  </script>
+</body>
+</html>
